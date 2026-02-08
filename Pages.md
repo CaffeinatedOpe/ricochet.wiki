@@ -9,5 +9,5 @@ github = 'https://github.com/CaffeinatedOpe/ricochet'
 Behavior, assuming base url is ricochet.caffeinatedope.net:  
 - going to `ricochet.caffeinatedope.net/blog` leads to `https://caffeinatedope.net/blog`
 - going to `ricochet.caffeinatedope.net/github` leads to `https://github.com/CaffeinatedOpe/ricochet`
-</br>
+<br/>
 That's... that's really it, honestly. Pretty basic at the moment.
